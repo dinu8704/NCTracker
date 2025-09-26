@@ -1,0 +1,16 @@
+@media (min-width: 640px) {
+    .sm\:max-w-sm {
+        max-width: 26rem!important;
+    }
+}
+
+/* chatbot modal make right */
+@media (min-width: 640px) {
+    .sm\:mx-auto {
+        margin-right: unset !important;
+    }
+}
+
+.bgOrContinue {
+    background-color:#f4f7fe;
+}
